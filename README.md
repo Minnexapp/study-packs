@@ -19,6 +19,7 @@ Minnex Study verifies every downloaded file against the pinned byte size and SHA
 | Wikidata rulers and families lineage pack | map-packs-2026-12-29 | wikidata-lineage-2026-12-31.json.gz | 4492936 | b7377d810af0412efb96188e9fccc07408badad3c24ba259ae1ee51f096b51db | CC0-1.0 |
 | Wikidata rulers and families lineage pack (previous) | map-packs-2026-12-29 | wikidata-lineage-2026-12-30.json.gz | 4453376 | d34c560a96f34239dcb0bbc3c71c94377d4966789d4e34b58ccb97964797da45 | CC0-1.0 |
 | Reviewed settlement identities and capital periods | map-packs-2026-12-29 | settlement-claims-2026-08-24.json | 34582 | 11da7cc9c74ebb20f978ce731fb8e6438bc8ce5877c980408aef05dfc2a6a378 | CC0-1.0 |
+| City and settlement art (2,280 portraits & map decor) | map-packs-2026-12-29 | world-settlement-art.sqlite | 300269568 | 54769c8204590ab70776e87d5045d6b05577f59bc4900153af6c823f6b5dcc8d | AGPL-3.0-or-later / CC0-1.0 / CC-BY-3.0 / CC-BY-SA-3.0-IGO |
 
 ## Published Public-Domain Produced Texts
 
